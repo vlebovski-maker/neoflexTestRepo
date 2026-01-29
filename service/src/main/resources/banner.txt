@@ -1,0 +1,10 @@
+${Ansi.DEFAULT}${AnsiStyle.BOLD}
+           _   _   ______   ____
+          | \ | | |  ____| / __ \
+          |  \| | | |__   | |  | |
+          | . ` | |  __|  | |  | |
+          | |\  | | |____ | |__| |
+          |_| \_| |______| \____/
+
+${spring.application.name}${Ansi.DEFAULT}
+:: Spring Boot ::                  ${spring-boot.formatted-version}
